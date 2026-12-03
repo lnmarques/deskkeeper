@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeskKeeper — Windows go back in place when monitors change</title>
+<meta name="description" content="Plug in or unplug a monitor and every window goes right back where it belongs. Window layout memory for Windows. By LNM.">
+<link rel="icon" href="logo.png">
+<style>
+  :root { color-scheme: light dark; --fg: #1d1d1f; --muted: #6e6e73; --bg: #fff; --card: #f5f5f7; --accent: #0067c0; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #f5f5f7; --muted: #98989d; --bg: #1c1c1e; --card: #2c2c2e; --accent: #4cc2ff; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 880px; margin: 0 auto; padding: 56px 24px 72px; }
+  header { display: flex; gap: 24px; align-items: center; }
+  header img { width: 96px; height: 96px; border-radius: 22px; }
+  h1 { font-size: 40px; line-height: 1.1; margin: 0; }
+  .tag { color: var(--muted); margin: 6px 0 0; }
+  .lead { font-size: 21px; margin: 32px 0 0; }
+  .cta { display: inline-block; margin: 28px 0 8px; padding: 12px 22px; border-radius: 10px; background: #0067c0; color: #fff; text-decoration: none; font-weight: 600; }
+  .shot { width: 100%; border-radius: 14px; margin: 32px 0; }
+  ul.features { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+  ul.features li { background: var(--card); border-radius: 12px; padding: 14px 16px; }
+  h2 { font-size: 22px; margin: 48px 0 8px; }
+  footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="logo.png" alt="DeskKeeper">
+    <div>
+      <h1>DeskKeeper</h1>
+      <p class="tag">Window layout memory for Windows · by LNM</p>
+    </div>
+  </header>
+
+  <p class="lead">Plug in or unplug a monitor and every window goes right back where it belongs.</p>
+  <a class="cta" href="https://apps.microsoft.com/detail/9N60V9D20PLT">Get it from Microsoft Store</a>
+
+  <img class="shot" src="screenshot-en.png" alt="DeskKeeper panel with the current monitor setup, saved layouts and remembered setups">
+
+  <ul class="features">
+    <li>Remembers window positions for each monitor setup</li>
+    <li>Restores automatically when you dock, undock or wake your PC</li>
+    <li>Maximized windows return to the right monitor</li>
+    <li>Named layouts: “Meeting”, “Coding”…</li>
+    <li>Ctrl+Alt+R restores, Ctrl+Alt+S saves</li>
+    <li>No data collected, works offline · 10 languages</li>
+  </ul>
+
+  <h2>Português</h2>
+  <p>O DeskKeeper memoriza onde fica cada janela em cada combinação de monitores e devolve tudo ao lugar quando você conecta ou desconecta um monitor ou acorda o PC. Também salva layouts com nome (“Reunião”, “Programando”) e restaura com Ctrl+Alt+R. Disponível em 10 idiomas.</p>
+
+  <h2>Support · Suporte</h2>
+  <p>Questions or problems: <a href="https://github.com/lnmarques/deskkeeper/issues">https://github.com/lnmarques/deskkeeper/issues</a></p>
+
+  <footer>
+    <p><a href="privacy.html">Privacy Policy · Política de Privacidade</a></p>
+    <p>© 2026 LNM</p>
+  </footer>
+</main>
+</body>
+</html>
