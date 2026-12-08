@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows forgets window positions after sleep · DeskKeeper</title>
+<meta name="description" content="Do all your windows jump to the main monitor when your PC wakes up? Why it happens with DisplayPort monitors and docks, what to try, and how to restore everything automatically.">
+<link rel="canonical" href="https://lnmarques.github.io/deskkeeper/guides/windows-forget-positions-after-sleep.html">
+<link rel="alternate" hreflang="pt-BR" href="https://lnmarques.github.io/deskkeeper/guides/pt/windows-forget-positions-after-sleep.html">
+<link rel="alternate" hreflang="en" href="https://lnmarques.github.io/deskkeeper/guides/windows-forget-positions-after-sleep.html">
+<link rel="alternate" hreflang="x-default" href="https://lnmarques.github.io/deskkeeper/guides/windows-forget-positions-after-sleep.html">
+<meta property="og:title" content="Windows forgets window positions after sleep">
+<meta property="og:description" content="Do all your windows jump to the main monitor when your PC wakes up? Why it happens with DisplayPort monitors and docks, what to try, and how to restore everything automatically.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lnmarques.github.io/deskkeeper/guides/windows-forget-positions-after-sleep.html">
+<link rel="icon" href="../logo.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Windows forgets window positions after sleep","description":"Do all your windows jump to the main monitor when your PC wakes up? Why it happens with DisplayPort monitors and docks, what to try, and how to restore everything automatically.","inLanguage":"en","dateModified":"2026-12-08","author":{"@type":"Organization","name":"LNM"},"mainEntityOfPage":"https://lnmarques.github.io/deskkeeper/guides/windows-forget-positions-after-sleep.html"}</script>
+<style>
+  :root { color-scheme: light dark; --fg: #1d1d1f; --muted: #6e6e73; --bg: #fff; --card: #f5f5f7; --accent: #0067c0; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #f5f5f7; --muted: #98989d; --bg: #1c1c1e; --card: #2c2c2e; --accent: #4cc2ff; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.65 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 24px 72px; }
+  nav { display: flex; gap: 12px; align-items: center; font-size: 15px; }
+  nav img { width: 32px; height: 32px; border-radius: 8px; }
+  nav .sp { flex: 1; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 28px 0 8px; }
+  h2 { font-size: 22px; margin: 36px 0 6px; }
+  .cta { display: inline-block; margin: 20px 0 4px; padding: 12px 22px; border-radius: 10px; background: #0067c0; color: #fff !important; text-decoration: none; font-weight: 600; }
+  .note, footer { color: var(--muted); font-size: 14px; }
+  footer { margin-top: 56px; }
+  a { color: var(--accent); }
+  li { margin: 4px 0; }
+  ul.list { padding-left: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <nav><img src="../logo.png" alt=""><a href="../">DeskKeeper</a> · <a href="../guides/">Guides</a><span class="sp"></span><a href="pt/windows-forget-positions-after-sleep.html" hreflang="pt">Português</a></nav>
+  <h1>Windows forgets window positions after sleep</h1>
+
+<p>You put your PC to sleep with windows neatly arranged across two or three monitors. When you come back, everything is stacked on the main monitor or resized. It happens a lot with DisplayPort and USB-C monitors and with docks.</p>
+
+<h2>Why it happens</h2>
+<p>Many DisplayPort and USB-C monitors really disconnect when they go to sleep. To Windows, it looks like the cable was pulled, so windows are moved to the remaining screen. When the monitor wakes up a few seconds later, Windows does not move them back.</p>
+
+<h2>What to try</h2>
+<ol>
+  <li><strong>Update your graphics driver</strong> (Intel, AMD or NVIDIA) and your dock firmware, if it has one.</li>
+  <li>In the monitor's own menu, look for options such as <strong>DP Deep Sleep</strong>, <strong>Auto Standby</strong> or <strong>Power saving</strong> and turn them off. The name depends on the brand.</li>
+  <li>In <strong>Settings → System → Display → Multiple displays</strong>, check <strong>Remember window locations based on monitor connection</strong>.</li>
+  <li>If you can, try an HDMI cable: on some monitors the problem goes away.</li>
+</ol>
+<p>This does not always fix it, because it depends on how each monitor and dock tell Windows they are back.</p>
+
+<h2>Restore everything automatically</h2>
+<p><strong>DeskKeeper</strong> notices when your PC wakes up and when monitors come back, waits for the display to settle and puts each window back where it was for that monitor combination. If anything slips, <strong>Ctrl+Alt+R</strong> restores it right away.</p>
+<a class="cta" href="https://apps.microsoft.com/detail/9N60V9D20PLT?cid=guide-windows-forget-positions-after-sleep-en">Get it from Microsoft Store</a>
+<p class="note">No data collected, works offline, 7-day free trial.</p>
+
+  <footer>
+    <p><a href="../privacy.html">Privacy Policy</a> · © 2026 LNM</p>
+    
+  </footer>
+</main>
+</body>
+</html>

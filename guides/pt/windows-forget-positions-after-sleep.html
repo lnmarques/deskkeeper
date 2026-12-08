@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows esquece a posição das janelas depois da suspensão · DeskKeeper</title>
+<meta name="description" content="Ao acordar o PC, as janelas vão todas para o monitor principal? Veja por que isso acontece com monitores DisplayPort e docks, o que testar e como restaurar tudo automaticamente.">
+<link rel="canonical" href="https://lnmarques.github.io/deskkeeper/guides/pt/windows-forget-positions-after-sleep.html">
+<link rel="alternate" hreflang="pt-BR" href="https://lnmarques.github.io/deskkeeper/guides/pt/windows-forget-positions-after-sleep.html">
+<link rel="alternate" hreflang="en" href="https://lnmarques.github.io/deskkeeper/guides/windows-forget-positions-after-sleep.html">
+<link rel="alternate" hreflang="x-default" href="https://lnmarques.github.io/deskkeeper/guides/windows-forget-positions-after-sleep.html">
+<meta property="og:title" content="Windows esquece a posição das janelas depois da suspensão">
+<meta property="og:description" content="Ao acordar o PC, as janelas vão todas para o monitor principal? Veja por que isso acontece com monitores DisplayPort e docks, o que testar e como restaurar tudo automaticamente.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lnmarques.github.io/deskkeeper/guides/pt/windows-forget-positions-after-sleep.html">
+<link rel="icon" href="../../logo.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Windows esquece a posição das janelas depois da suspensão","description":"Ao acordar o PC, as janelas vão todas para o monitor principal? Veja por que isso acontece com monitores DisplayPort e docks, o que testar e como restaurar tudo automaticamente.","inLanguage":"pt-BR","dateModified":"2026-12-08","author":{"@type":"Organization","name":"LNM"},"mainEntityOfPage":"https://lnmarques.github.io/deskkeeper/guides/pt/windows-forget-positions-after-sleep.html"}</script>
+<style>
+  :root { color-scheme: light dark; --fg: #1d1d1f; --muted: #6e6e73; --bg: #fff; --card: #f5f5f7; --accent: #0067c0; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #f5f5f7; --muted: #98989d; --bg: #1c1c1e; --card: #2c2c2e; --accent: #4cc2ff; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.65 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 24px 72px; }
+  nav { display: flex; gap: 12px; align-items: center; font-size: 15px; }
+  nav img { width: 32px; height: 32px; border-radius: 8px; }
+  nav .sp { flex: 1; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 28px 0 8px; }
+  h2 { font-size: 22px; margin: 36px 0 6px; }
+  .cta { display: inline-block; margin: 20px 0 4px; padding: 12px 22px; border-radius: 10px; background: #0067c0; color: #fff !important; text-decoration: none; font-weight: 600; }
+  .note, footer { color: var(--muted); font-size: 14px; }
+  footer { margin-top: 56px; }
+  a { color: var(--accent); }
+  li { margin: 4px 0; }
+  ul.list { padding-left: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <nav><img src="../../logo.png" alt=""><a href="../../">DeskKeeper</a> · <a href="../../guides/">Guias</a><span class="sp"></span><a href="../windows-forget-positions-after-sleep.html" hreflang="en">English</a></nav>
+  <h1>Windows esquece a posição das janelas depois da suspensão</h1>
+
+<p>Você deixa o PC em suspensão com as janelas arrumadas em dois ou três monitores. Ao voltar, está tudo empilhado no monitor principal ou no tamanho errado. O problema é frequente com monitores ligados por DisplayPort, USB-C e docks.</p>
+
+<h2>Por que acontece</h2>
+<p>Muitos monitores DisplayPort e USB-C "desligam" de verdade quando entram em repouso. Para o Windows, é como se o cabo tivesse sido tirado: as janelas são movidas para a tela que sobrou. Quando o monitor acorda, alguns segundos depois, o Windows não as devolve.</p>
+
+<h2>O que testar</h2>
+<ol>
+  <li><strong>Atualize o driver de vídeo</strong> (Intel, AMD ou NVIDIA) e o firmware da dock, se houver.</li>
+  <li>No menu do próprio monitor, procure opções como <strong>DP Deep Sleep</strong>, <strong>Auto Standby</strong> ou <strong>Power saving</strong> e desligue-as. O nome muda conforme a marca.</li>
+  <li>Em <strong>Configurações → Sistema → Tela → Vários monitores</strong>, marque <strong>Lembrar locais das janelas com base na conexão do monitor</strong>.</li>
+  <li>Se for possível, teste com cabo HDMI: em alguns monitores o problema some.</li>
+</ol>
+<p>Nem sempre isso resolve, porque depende de como cada monitor e cada dock avisam o Windows que acordaram.</p>
+
+<h2>Restaurar tudo automaticamente</h2>
+<p>O <strong>DeskKeeper</strong> percebe quando o PC acorda e quando os monitores voltam, espera a tela se estabilizar e devolve cada janela à posição que ela tinha naquela combinação de monitores. Se algo escapar, <strong>Ctrl+Alt+R</strong> restaura na hora.</p>
+<a class="cta" href="https://apps.microsoft.com/detail/9N60V9D20PLT?cid=guide-windows-forget-positions-after-sleep-pt">Baixar na Microsoft Store</a>
+<p class="note">Sem coleta de dados, funciona sem internet, 7 dias de teste grátis.</p>
+
+  <footer>
+    <p><a href="../../privacy.html">Política de Privacidade</a> · © 2026 LNM</p>
+    
+  </footer>
+</main>
+</body>
+</html>
